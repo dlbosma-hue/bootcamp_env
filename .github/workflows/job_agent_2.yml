@@ -1,4 +1,4 @@
-name: Daily Job Digest (AI PM)
+name: Job Digest 3x/Week (AI PM)
 
 on:
   schedule:
@@ -14,7 +14,7 @@ on:
     # was removed. If exact daily timing becomes critical, trigger this via
     # an external scheduler (e.g. cron-job.org) calling the GitHub API
     # workflow_dispatch endpoint instead of relying on GitHub's own cron.
-    - cron: '12 7 * * *'
+    - cron: '12 7 * * 1,3,5'   # Mon/Wed/Fri 07:12 UTC = 08:12 CET / 09:12 CEST
   workflow_dispatch:          # allow manual trigger from GitHub UI
 
 jobs:

@@ -1,8 +1,8 @@
-name: Daily Job Digest (IT Manager)
+name: Job Digest 3x/Week (IT Manager)
 
 on:
   schedule:
-    - cron: '0 7 * * *'   # Daily 07:00 UTC = 09:00 CEST / 08:00 CET
+    - cron: '0 7 * * 1,3,5'   # Mon/Wed/Fri 07:00 UTC = 08:00 CET / 09:00 CEST
   workflow_dispatch:          # allow manual trigger from GitHub UI
 
 jobs:
