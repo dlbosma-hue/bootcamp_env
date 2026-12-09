@@ -1,179 +1,4 @@
 {
-  "8d73fc8bfe7859dcc09aff7e90d10e5e": {
-    "title": "Teamleitung IT (m/w/d)",
-    "company": "mamgo | Talente \ud83d\udd17 Jobs",
-    "first_seen": "2026-11-07"
-  },
-  "c4522792755ac992d24c82bc977a2ea1": {
-    "title": "SAP Programm- und Projektleiter Business Transformation - Technology Consulting (w/m/d)",
-    "company": "EY",
-    "first_seen": "2026-11-07"
-  },
-  "362238a4d5fa6fe3a21297e571f42bd2": {
-    "title": "Domain Architect Labor IT & Digitalisierung (m/w/d)",
-    "company": "IMD Berlin",
-    "first_seen": "2026-11-07"
-  },
-  "9bef78284a3080e33961428bfbcc03e2": {
-    "title": "Chief Expert Enterprise Architect (f/m/d) - MU Germany",
-    "company": "SAP",
-    "first_seen": "2026-11-07"
-  },
-  "ca8b5dadd06c3f0af60030d7c45b2aec": {
-    "title": "Solution Architect Digital Products (f/m/d)",
-    "company": "Siemens Energy",
-    "first_seen": "2026-11-07"
-  },
-  "d8be8efcbd2f741ac08d762fae297903": {
-    "title": "Senior Consultant Technology Risk - IT Audit & Cybersicherheit (w/m/d)",
-    "company": "EY",
-    "first_seen": "2026-11-07"
-  },
-  "7e38512502e1563ca5223e08d0e40068": {
-    "title": "Service Owner IT-Security",
-    "company": "NAXCON GROUP",
-    "first_seen": "2026-11-07"
-  },
-  "a2a4f248807cfbc19666bbef35d61df1": {
-    "title": "Senior IT Consultant / Teamleiter \u2013 CIAM (m/w/d) - Jobbird.com",
-    "company": "Jobster",
-    "first_seen": "2026-11-07"
-  },
-  "7f35fdd3d2655d5e192ab337d3e11bc7": {
-    "title": "IT-Portfolio Manager:in (w/m/d)",
-    "company": "Deutsche Bahn",
-    "first_seen": "2026-11-07"
-  },
-  "5788b748e853ed36970565fceb378c32": {
-    "title": "ITSM Consultant (all genders)",
-    "company": "adesso SE",
-    "first_seen": "2026-11-07"
-  },
-  "f009f19616f4bae7480ae62dcf4f2097": {
-    "title": "Solution Architect Digital Products (f/m/d)",
-    "company": "Siemens Energy",
-    "first_seen": "2026-11-07"
-  },
-  "967813a972618bba311378edb7d399f0": {
-    "title": "Principal Enterprise Architect Defense Cloud Services (m/f/d/x)",
-    "company": "T-Mobile",
-    "first_seen": "2026-11-07"
-  },
-  "bf6a5036d1efdb83559756d79d894428": {
-    "title": "IT-Supporter*in (m/w/d)",
-    "company": "Cornelsen",
-    "first_seen": "2026-11-07"
-  },
-  "80b745c26130b2aee4784608538c655a": {
-    "title": "Operational IT Lead (m/w/d)",
-    "company": "iris-GmbH infrared & intelligent sensors",
-    "first_seen": "2026-11-07"
-  },
-  "af66443ce88acf7265f8e8eeab9b14ce": {
-    "title": "IT-Leiter Immobilienwirtschaft (w/d/m)",
-    "company": "GESOBAU AG",
-    "first_seen": "2026-11-07"
-  },
-  "715866ef9f1dafa2507ea6ddadaca9ed": {
-    "title": "IT-Vertrieb Public Sector Consultant (m/w/d)",
-    "company": "netgo group GmbH",
-    "first_seen": "2026-11-07"
-  },
-  "fbdfc03698c2c3e580f1762ec92528fd": {
-    "title": "Solution Architect - Remedial Action & Capacity Management (w/m/d)",
-    "company": "50Hertz Transmission GmbH",
-    "first_seen": "2026-11-07"
-  },
-  "d083a784d43dc43db34b3402b42ba6ad": {
-    "title": "IT Consultant m/w/d)",
-    "company": "NKuber Consulting",
-    "first_seen": "2026-11-07"
-  },
-  "8d49e15c85f76c90c6e4b1780faad850": {
-    "title": "IT-Consultant Digitalisierung Schienenverkehr (m/w/d)",
-    "company": "quo connect management consulting GmbH",
-    "first_seen": "2026-11-07"
-  },
-  "22d9b38307e23fb2912c85447440187e": {
-    "title": "Cybersecurity Consultant - IT-Sicherheit / Cloud Security (m/w/d)",
-    "company": "Workwise GmbH",
-    "first_seen": "2026-11-07"
-  },
-  "721e4ac3641860ca0a9e3833f4fd3c37": {
-    "title": "Solution Architect (w/m/d)",
-    "company": "50Hertz Transmission GmbH",
-    "first_seen": "2026-11-08"
-  },
-  "40503103062376c92393f726a2f2bdaf": {
-    "title": "Senior IT Architect - Collaboration File Share (m/w/d)",
-    "company": "BWI GmbH",
-    "first_seen": "2026-11-08"
-  },
-  "df7187b1fcc5788d0ea6c766c3754d92": {
-    "title": "IT/OT Architect Produktionssysteme (all genders)",
-    "company": "adesso SE",
-    "first_seen": "2026-11-08"
-  },
-  "486c6388070a1fa789f0d74bb04bfee9": {
-    "title": "IT-L\u00f6sungsarchitekt*in/ Solution Architect (m/w/d) - Technical Lead beim IT-Dienstleister des Landes",
-    "company": "DVZ Datenverarbeitungszentrum Mecklenburg-Vorpommern GmbH",
-    "first_seen": "2026-11-08"
-  },
-  "c0de3f0fe149bacfd32c6d0c32201bf0": {
-    "title": "IT/OT Security Architect (w/m/d)",
-    "company": "50Hertz Transmission GmbH",
-    "first_seen": "2026-11-08"
-  },
-  "b547bb19c6a1d01afe9ddf2e8a16687c": {
-    "title": "IT Consulting Team Lead Microsoft Dynamics 365 CRM/CE (m/w/d)",
-    "company": "Instaffo",
-    "first_seen": "2026-11-08"
-  },
-  "28f6e564309a4a1a7ecd857a64ea786f": {
-    "title": "Senior Consultant Supply Chain Digitalisierung f\u00fcr die Prozessindustrie (all genders)",
-    "company": "adesso SE",
-    "first_seen": "2026-11-08"
-  },
-  "c16e7521df19b4b83ed4d5f7d1eb152c": {
-    "title": "ServiceNow Experte mit ITSM Fokus (m/w/d)",
-    "company": "immowelt",
-    "first_seen": "2026-11-08"
-  },
-  "905e01e283c2d501c5362c36a7ded151": {
-    "title": "Product Owner Logistik & Last Mile IT Systems (m/w/d)",
-    "company": "flaschenpost SE",
-    "first_seen": "2026-11-08"
-  },
-  "99fc9b5c6ad5ae2fb2d5834973097c58": {
-    "title": "IT-Teamleiter (m/w/d) Business Solutions",
-    "company": "DIN Deutsches Institut f\u00fcr Normung e. V.",
-    "first_seen": "2026-11-08"
-  },
-  "f2f8d4a82edda7023b58d9875c6edbdc": {
-    "title": "IT-Teamleiter (m/w/d) Infrastruktur und Plattformen",
-    "company": "DIN Deutsches Institut f\u00fcr Normung e. V.",
-    "first_seen": "2026-11-08"
-  },
-  "7dd9b1debd1271cded7e6386c12f75b0": {
-    "title": "Operational IT Lead (m/w/d)",
-    "company": "iris-GmbH infrared & intelligent sensors",
-    "first_seen": "2026-11-08"
-  },
-  "90921d6281d16f357c52d3ef70fb4fe1": {
-    "title": "Associate Director Enterprise Architecture (all genders)",
-    "company": "Accenture Dienstleistungen GmbH",
-    "first_seen": "2026-11-08"
-  },
-  "12ed26311e55c5cc473ad44bd62a77b8": {
-    "title": "IT-Portfoliomanager (m/w/d)",
-    "company": "Deutsche Energie-Agentur (dena)",
-    "first_seen": "2026-11-08"
-  },
-  "780424d2ce1440a5e9e394ee28eba94c": {
-    "title": "IT Account Manager Public Sector | Marktanalyse, Portfolioentwicklung | bis 110.000\u20ac, remote (mwd)",
-    "company": "Vesterling AG",
-    "first_seen": "2026-11-08"
-  },
   "8687c2c2b899bf8c317c27c8cbb3f267": {
     "title": "IT-Leiter Immobilienwirtschaft (w/d/m)",
     "company": "GESOBAU AG",
@@ -3853,5 +3678,205 @@
     "title": "IT Projektleiter \u00d6ffentliche Verwaltung (all genders)",
     "company": "Accenture Dienstleistungen GmbH",
     "first_seen": "2026-12-07"
+  },
+  "6cc5acfe4fc1ee7ea75eebec2a2761ab": {
+    "title": "Teamleitung IT Infrastructure & Operations (w/m/d) IT-Systembetreuung",
+    "company": "Freiberger Lebensmittel GmbH",
+    "first_seen": "2026-12-09"
+  },
+  "97bd2ce30ddaebc2cdee2680d1e44f3f": {
+    "title": "IT-Teamleiter (m/w/d) Infrastruktur und Plattformen",
+    "company": "DIN Deutsches Institut f\u00fcr Normung e. V.",
+    "first_seen": "2026-12-09"
+  },
+  "42c00387232469ad7c2fdc6f8821aae2": {
+    "title": "IT Operations Manager (m/w/d)",
+    "company": "HEADMATCH",
+    "first_seen": "2026-12-09"
+  },
+  "610e63719713acb02de58317d5b5c80f": {
+    "title": "Head of Technology (m/w/d)",
+    "company": "KU64 Dr. Ziegler & Partner Zahn\u00e4rzte",
+    "first_seen": "2026-12-09"
+  },
+  "9750760b78f4a3bb1d6d8f786a24f466": {
+    "title": "IT-Leiter (m/w/d)",
+    "company": "CG Group GmbH",
+    "first_seen": "2026-12-09"
+  },
+  "5f3b7bee5486fe4dc5053f1875843395": {
+    "title": "Enterprise Architect",
+    "company": "Infosys",
+    "first_seen": "2026-12-09"
+  },
+  "5c34f0977c85512ac84d060d8a74a1fe": {
+    "title": "(Senior) Consultant CIO Advisory (w/m/d)",
+    "company": "PwC Deutschland",
+    "first_seen": "2026-12-09"
+  },
+  "f38f79c746d3a3c919792728deb403b9": {
+    "title": "Senior Consultant Cyber Security Strategy & Transformation (m/w/d)",
+    "company": "Deloitte",
+    "first_seen": "2026-12-09"
+  },
+  "afb397a9991bbb5f10a013ce063aa326": {
+    "title": "Digital & IT Architect \u2013 Secure Defence Environment",
+    "company": "Rolls-Royce",
+    "first_seen": "2026-12-09"
+  },
+  "c289850b61b3a6e3a18ddd74785aafce": {
+    "title": "Senior Consultant IT-Management & Transformation (m/w/d)",
+    "company": "Appsfactory",
+    "first_seen": "2026-12-09"
+  },
+  "724a3ce5cae75c70378f315d02bdeaee": {
+    "title": "(Senior) Manager CIO Advisory (w/m/d)",
+    "company": "PwC Deutschland",
+    "first_seen": "2026-12-09"
+  },
+  "302a916c3940088a20c2959908b8ddb6": {
+    "title": "Senior IT Risk & Controls Analyst",
+    "company": "GetYourGuide",
+    "first_seen": "2026-12-09"
+  },
+  "96a4c61f833fd3fa9d6d43684bf3be4a": {
+    "title": "Lead IT Architect ITSM (m/w/d)",
+    "company": "BWI GmbH",
+    "first_seen": "2026-12-09"
+  },
+  "5f2fa1fc9fba20c86c7c4ac92891c4b4": {
+    "title": "Senior Consultant ServiceNow IT-Asset Management (m/w/d)",
+    "company": "Deloitte",
+    "first_seen": "2026-12-09"
+  },
+  "fe604e14b393bd8f1ed7206ce2e63e61": {
+    "title": "ITSM-Consultant Public Sector (all genders)",
+    "company": "]init[ - Services for the eSociety",
+    "first_seen": "2026-12-09"
+  },
+  "51e972b6e616f5ef51bd0c969b01f7d1": {
+    "title": "(Senior) ITSM Process Owner (m/w/d)",
+    "company": "Axel Springer",
+    "first_seen": "2026-12-09"
+  },
+  "e656a79cc2a771a6a8bca3a446a84c27": {
+    "title": "IT-Leiter (m/w/d)",
+    "company": "CG Elementum AG",
+    "first_seen": "2026-12-09"
+  },
+  "5a990df6664b24148462213b03b63513": {
+    "title": "Technical Co-Founder / CTO \u2013 AI for Healthcare",
+    "company": "Founders Factory",
+    "first_seen": "2026-12-09"
+  },
+  "b675e94e63a157751d5a63a4a17ad438": {
+    "title": "(Senior) IT-Architect Insurance (m/w/d)",
+    "company": "AAA Auctor Actor Advisor GmbH",
+    "first_seen": "2026-12-09"
+  },
+  "151449d29da6d773c2fb0bb1706dcc59": {
+    "title": "Senior Consultant Cloud Solution Architect \u2013 Business Technology (w/m/d)",
+    "company": "Capgemini Invent",
+    "first_seen": "2026-12-09"
+  },
+  "ef55d22079c698993f86d7dabad18923": {
+    "title": "(Senior) Manager Cloud Solution Architect \u2013 Business Technology (w/m/d)",
+    "company": "Capgemini Invent",
+    "first_seen": "2026-12-09"
+  },
+  "d167e15efa6127db4c2dd8c9ac86aaf5": {
+    "title": "Senior SAP BTP Cloud Solution Architect (m/w/d)",
+    "company": "mi.ro Personalvermittlung",
+    "first_seen": "2026-12-09"
+  },
+  "8b38e5a8d8e9308867a6a70a99aaaa83": {
+    "title": "Infrastructure & Internal IT Lead (all genders)",
+    "company": "DigitalService GmbH des Bundes",
+    "first_seen": "2026-12-09"
+  },
+  "59f04130b767d2ad7362e23dd684b82d": {
+    "title": "Pre-Sales Architect/Solution Architect. (Fluent German)",
+    "company": "Axway Software SA",
+    "first_seen": "2026-12-09"
+  },
+  "7003b681799c3f0ae63431d42179711b": {
+    "title": "ITSM-Consultant Public Sector (all genders)",
+    "company": "]init[ AG",
+    "first_seen": "2026-12-09"
+  },
+  "f15daf8a94bf88fa08aef9379b125791": {
+    "title": "IT-Administrator Client Management (all genders)",
+    "company": "DATAGROUP BIT Oldenburg GmbH",
+    "first_seen": "2026-12-09"
+  },
+  "ed0acd29fae7cc7cb90167786ea37205": {
+    "title": "IT-Projektmanager (m/w/d) 2nd Level Support",
+    "company": "DIN",
+    "first_seen": "2026-12-09"
+  },
+  "da224c7ac5ab8783a40401cc6a5bdd2b": {
+    "title": "IT-Administrator Client Management (all genders)",
+    "company": "DATAGROUP SE",
+    "first_seen": "2026-12-09"
+  },
+  "b0e69af932427fbb9d3c7882800ed405": {
+    "title": "IT-Consultant Gefechtsfeldservices (m/w/d)",
+    "company": "BWI GmbH",
+    "first_seen": "2026-12-09"
+  },
+  "b0a58da686833faabc29ce49599a95d0": {
+    "title": "IT-Administrator (m/w/d)",
+    "company": "POELLATH Rechtsanw\u00e4lte",
+    "first_seen": "2026-12-09"
+  },
+  "140d1b47c6de16aed1044a2d2acb1650": {
+    "title": "IT-Experte Senior SAP-HCM-Berater (m/w/d)",
+    "company": "Deutsche Post & DHL",
+    "first_seen": "2026-12-09"
+  },
+  "f13f96b231ce63f7f663b4bc54df1742": {
+    "title": "Abteilungsleiter*in IT-Infrastruktur Solutions (m/w/d)",
+    "company": "DIS AG Germany",
+    "first_seen": "2026-12-09"
+  },
+  "928fde24710a56757e859fad628e3e2e": {
+    "title": "Referatsleitung Krankenhaus IT (m/w/d)",
+    "company": "DIS AG Germany",
+    "first_seen": "2026-12-09"
+  },
+  "9aff72c09012843d8de861757de4e83f": {
+    "title": "Working Teamlead ITSM Solutions - Matrix42 (m/w/d)",
+    "company": "netgo group GmbH",
+    "first_seen": "2026-12-09"
+  },
+  "975e73b69d0c4c587c7e175786f7246a": {
+    "title": "Teamleitung IT Infrastructure & Operations (w/m/d) IT-Systembetreuung",
+    "company": "S\u00fcdzucker Group",
+    "first_seen": "2026-12-09"
+  },
+  "12ed26311e55c5cc473ad44bd62a77b8": {
+    "title": "IT-Portfoliomanager (m/w/d)",
+    "company": "Deutsche Energie-Agentur (dena)",
+    "first_seen": "2026-12-09"
+  },
+  "9ac3c6328b45024f445b6edbaf52586c": {
+    "title": "IT Business Partner*in (m/w/d)",
+    "company": "USHIO Industry & Entertainment GmbH",
+    "first_seen": "2026-12-09"
+  },
+  "29df1a138067e42d24af1f2216385700": {
+    "title": "IT-Projektmanager Infrastruktur und Systeme (m/w/d)",
+    "company": "BT Berlin Transport GmbH",
+    "first_seen": "2026-12-09"
+  },
+  "010e80f8dadfd54be7790292c7c275f5": {
+    "title": "Senior IT-Projectmanager (all genders): Microsoft-Gro\u00dfprojekte",
+    "company": "mi.ro Personalvermittlung",
+    "first_seen": "2026-12-09"
+  },
+  "c6c9c5495ecb2f2c79d0fbf80e93c33e": {
+    "title": "IT-Krisenmanager (all genders) gesucht: Bring Gro\u00dfprojekte zur\u00fcck auf Kurs!",
+    "company": "mi.ro Personalvermittlung",
+    "first_seen": "2026-12-09"
   }
 }
