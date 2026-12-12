@@ -1,499 +1,4 @@
 {
-  "8687c2c2b899bf8c317c27c8cbb3f267": {
-    "title": "IT-Leiter Immobilienwirtschaft (w/d/m)",
-    "company": "GESOBAU AG",
-    "first_seen": "2026-11-09"
-  },
-  "f2919eca7f7972948b099a61531b34be": {
-    "title": "Teamleitung IT (m/w/d)",
-    "company": "mamgo | Talente \ud83d\udd17 Jobs",
-    "first_seen": "2026-11-09"
-  },
-  "fba269ec8ac8790084bafad520e86508": {
-    "title": "Abteilungsleiter:in Technik & IT",
-    "company": "Syben Consulting",
-    "first_seen": "2026-11-09"
-  },
-  "ee5cbabcc14cac517d27e2a7ad83ea54": {
-    "title": "Gesch\u00e4ftsbereichsleiter (m/w/d) Interne Services / IT",
-    "company": "AOK Rheinland/Hamburg - Die Gesundheitskasse",
-    "first_seen": "2026-11-09"
-  },
-  "40e41cc8b3f5fb1134ad4cb75ff2f219": {
-    "title": "Technical Lead - IT & Operations (f/m/d)",
-    "company": "Omnicom Media",
-    "first_seen": "2026-11-09"
-  },
-  "88b6d454691ed56f12afe839158307e9": {
-    "title": "Gesch\u00e4ftsbereichsleiter (m/w/d) Interne Services / IT",
-    "company": "AOK Nordost - Die Gesundheitskasse Servicecenter Gadebusch",
-    "first_seen": "2026-11-09"
-  },
-  "f461a060ee857414c54bdf7a279d529a": {
-    "title": "Head of Technology (m/w/d)",
-    "company": "KU64 Dr. Ziegler & Partner Zahn\u00e4rzte",
-    "first_seen": "2026-11-09"
-  },
-  "3828651b724d15f2492bb7db49e6cea4": {
-    "title": "Business Unit Leiter BOS Digitalisierung (w/m/d)",
-    "company": "Personalberatung Rochus Mummert",
-    "first_seen": "2026-11-09"
-  },
-  "9c6a936e2f0a1dcc1a91a65a35f18d9e": {
-    "title": "Senior IT Security Manager (m/w/d)",
-    "company": "persona service",
-    "first_seen": "2026-11-09"
-  },
-  "c74d7eea150e0e135d7d49c5d0575fa6": {
-    "title": "Manager Deals IT Solutions (w/m/d)",
-    "company": "PwC Deutschland",
-    "first_seen": "2026-11-09"
-  },
-  "9150df8f1041a0472b57ca05808992d8": {
-    "title": "Manager IT Public Sector (w/m/d)",
-    "company": "PwC Deutschland",
-    "first_seen": "2026-11-09"
-  },
-  "512886c697e9ce475723caeeffb03c42": {
-    "title": "Consultant IT Public Sector (w/m/d)",
-    "company": "PwC Deutschland",
-    "first_seen": "2026-11-09"
-  },
-  "6f1ea1a7543f7347b4fb2c075775679a": {
-    "title": "Principal Enterprise Architect Professional Services (Germany)",
-    "company": "Adobe",
-    "first_seen": "2026-11-09"
-  },
-  "a530ea8a1cf96a9a24af5f0e44cfcbe9": {
-    "title": "Datenschutzkoordinator / IT-Sicherheitskoordinator (w/m/d)",
-    "company": "StackFuel",
-    "first_seen": "2026-11-09"
-  },
-  "429468f6488c13949b15faf193462494": {
-    "title": "Manager IT-Compliance Financial Services (w/m/d)",
-    "company": "PwC Deutschland",
-    "first_seen": "2026-11-09"
-  },
-  "c2a1f6b912897f9622e448d63d5da7a1": {
-    "title": "Datenschutzkoordinator / IT-Sicherheitskoordinator (w/m/d)",
-    "company": "Multiverse",
-    "first_seen": "2026-11-09"
-  },
-  "bfe60d4156d680a9a10a2d8c31691dec": {
-    "title": "Consultant IT-Compliance Financial Services (w/m/d)",
-    "company": "PwC Deutschland",
-    "first_seen": "2026-11-09"
-  },
-  "1e3706f07185fa14ab546118e3e9b35a": {
-    "title": "(Senior) Berater Datenschutz - Cyber Security (w/m/d)",
-    "company": "EY",
-    "first_seen": "2026-11-09"
-  },
-  "64e0e8b574aaebb54de2b1da2e7ad551": {
-    "title": "Senior IT Security Consultant (all genders)",
-    "company": "]init[ - Services for the eSociety",
-    "first_seen": "2026-11-09"
-  },
-  "97d26ebb31439572e22a7679f5c62b75": {
-    "title": "Managing/Senior Consultant Digitalisierung Innere Sicherheit (all genders)",
-    "company": "adesso SE",
-    "first_seen": "2026-11-09"
-  },
-  "0a2ac938c6c42fed47048ecefffca62d": {
-    "title": "Consultant (m/w/d) Digitalisierung - Consulting, Ingenieur",
-    "company": "Syncwork Ag",
-    "first_seen": "2026-11-09"
-  },
-  "37b3a433deb54ad1c23dff26cb9501e6": {
-    "title": "Lead SAP Enterprise Architect (m/w/d)",
-    "company": "conet",
-    "first_seen": "2026-11-09"
-  },
-  "7e6266f7fed8e18e63784f67a769b4c1": {
-    "title": "Senior Projektleiter (m/w/d)",
-    "company": "Assecor GmbH",
-    "first_seen": "2026-11-09"
-  },
-  "fa5624ca6e6243926ae539b1f8c5ba0e": {
-    "title": "IT Support & Workplace (ITSW) Agent",
-    "company": "BMG",
-    "first_seen": "2026-11-09"
-  },
-  "b1f8444e607f91788f7837e454b6da68": {
-    "title": "IT Administrator (all genders)",
-    "company": "DigitalService",
-    "first_seen": "2026-11-09"
-  },
-  "c29908ace76dac019c47f6d97c35b933": {
-    "title": "Datenschutzkoordinator / IT-Sicherheitskoordinator (w/m/d)",
-    "company": "StackFuel GmbH",
-    "first_seen": "2026-11-09"
-  },
-  "22fd236458347898ea24cb888964cde0": {
-    "title": "Sourcing IT",
-    "company": "Chain IQ",
-    "first_seen": "2026-11-09"
-  },
-  "6b2458035e5365aa19dd9ee8ba6262c2": {
-    "title": "Koordinator*in IT Gesamtportfolio",
-    "company": "Deutsche Rentenversicherung",
-    "first_seen": "2026-11-09"
-  },
-  "a1b164cc2c02276a095c48fbfdc72aa8": {
-    "title": "IT Support, based in Berlin",
-    "company": "Book a Wizard",
-    "first_seen": "2026-11-09"
-  },
-  "e6614a1081d75740f1166fefd9e2d6f1": {
-    "title": "Systemintegrator*in im IT-Kundendienst",
-    "company": "Deutsche Rentenversicherung",
-    "first_seen": "2026-11-09"
-  },
-  "36e352bfa1791e411a607b8ec30639c7": {
-    "title": "Sourcing IT",
-    "company": "Chain IQ",
-    "first_seen": "2026-11-09"
-  },
-  "c8418c344516d2fb312d35170c2d7762": {
-    "title": "Netzwerk- / IT-Administration",
-    "company": "Projektron GmbH",
-    "first_seen": "2026-11-09"
-  },
-  "f2df192f09736ab74a2fef9663ae8cf5": {
-    "title": "Senior Sales Manager (m/w/d) \u2013 SaaS Cyber Security",
-    "company": "cysmo\u00ae",
-    "first_seen": "2026-11-09"
-  },
-  "ed29875acdcaa307e6ba4da669e58b95": {
-    "title": "IT Support / Technische Kundenbetreuung",
-    "company": "Projektron GmbH",
-    "first_seen": "2026-11-09"
-  },
-  "dee46178acd85ad09508549f4478ac8b": {
-    "title": "Operational IT Lead (m/w/d)",
-    "company": "iris-GmbH infrared & intelligent sensors",
-    "first_seen": "2026-11-09"
-  },
-  "9e725106413c7e57f083ae048f687eae": {
-    "title": "IT Enterprise Architect (m/w/d), Berlin - ID: 14621",
-    "company": "Dussmann Group",
-    "first_seen": "2026-11-09"
-  },
-  "b0eba7b005a58bb403a01f4fbcd485f7": {
-    "title": "Solution Architect - Remedial Action & Capacity Management (w/m/d)",
-    "company": "50Hertz Transmission GmbH",
-    "first_seen": "2026-11-09"
-  },
-  "6ccc27a0bf117531ddcd210500b95f8a": {
-    "title": "Lead IT Architect (m/w/d) bei innovationsstarken, zukunftsstarken Konzern in Deutschland",
-    "company": "KA Resources Recruitment SLU",
-    "first_seen": "2026-11-09"
-  },
-  "f936f4356ccf6f57480c202ada7ed18e": {
-    "title": "Business Unit Leiter BOS Digitalisierung (w/m/d)",
-    "company": "Rochus Mummert digital GmbH",
-    "first_seen": "2026-11-09"
-  },
-  "4457775bf41faf9b1f4d87020b7d582a": {
-    "title": "Referent Digital Transformation m/w/d",
-    "company": "SPIE Deutschland & Zentraleuropa",
-    "first_seen": "2026-11-09"
-  },
-  "0c74f659c124036f708adae177dedfc2": {
-    "title": "Principal Consultant (m/w/d) Netzwerkarchitekturen & Strategische Beratung",
-    "company": "Ratiodata SE",
-    "first_seen": "2026-11-09"
-  },
-  "9ea459b5e03c5f5b3b0ff3c5f9b9f728": {
-    "title": "IT-Leiter Immobilienwirtschaft (w/d/m)",
-    "company": "GESOBAU AG",
-    "first_seen": "2026-11-09"
-  },
-  "705bad40acfb0fdef785e2217a10898f": {
-    "title": "Teamleiter IT (m/w/d) Administration & Infrastruktur in der Energieversorgung",
-    "company": "HAPEKO Deutschland GmbH",
-    "first_seen": "2026-11-09"
-  },
-  "596fc930292f50ab3f9f7ea02978d90e": {
-    "title": "Technischer Programmleiter IT- & Netzwerksysteme (m/w/d)",
-    "company": "Rheinmetall Electronics GmbH",
-    "first_seen": "2026-11-09"
-  },
-  "5b3cbd8eaf9baae121bb3d92ff7f3ab1": {
-    "title": "Leitung IT (m/w/d)",
-    "company": "DRK Landesverband Westfalen-Lippe BBS GmbH",
-    "first_seen": "2026-11-09"
-  },
-  "9174805309db0da6b502c4512f917f85": {
-    "title": "Standortleiter IT-Service - Videotechnik / Vertrieb (m/w/d)",
-    "company": "Funkwerk Security Solutions GmbH",
-    "first_seen": "2026-11-09"
-  },
-  "7dec0be104f57f91448196bce06215be": {
-    "title": "Head of Laboratory IT Applications (m/w/d)",
-    "company": "Labor Dr. von Froreich GmbH",
-    "first_seen": "2026-11-09"
-  },
-  "d6993b8d68f6f29fb5886c2c3f03b257": {
-    "title": "Director - Solution Architecture, Financial Services (m/f/d)",
-    "company": "EPAM Systems GmbH",
-    "first_seen": "2026-11-09"
-  },
-  "1bc24784defdc61007cd86b34f32e41f": {
-    "title": "Senior IT System Architect (m/w/d)",
-    "company": "Bundesdruckerei-Gruppe",
-    "first_seen": "2026-11-09"
-  },
-  "2d3a38a1273c41d289f84d6f753d48a5": {
-    "title": "IT-Leiter (m/w/d) - Infrastruktur & Digitalisierung",
-    "company": "Weissenh\u00e4user Strand GmbH & Co. KG",
-    "first_seen": "2026-11-09"
-  },
-  "0be3bedf8097f05cb031521703f2235d": {
-    "title": "Infrastructure Program Manager",
-    "company": "Proxima Fusion GmbH",
-    "first_seen": "2026-11-09"
-  },
-  "226eed36673182bfab32ff5369cbf97c": {
-    "title": "Account Manager (m/w/d) f\u00fcr WLAN & IT-Infrastruktur",
-    "company": "AGIQON GmbH",
-    "first_seen": "2026-11-09"
-  },
-  "26c93d17486e643d6f3660a4b80b509c": {
-    "title": "Team Lead Foundational IT Europe (all genders)",
-    "company": "STARTEAM Global Germany GmbH",
-    "first_seen": "2026-11-09"
-  },
-  "16948b57776a8b3af8ce9bb3e1ca2d3a": {
-    "title": "Inhouse IT-Consultant \u2013 Anforderungsmanagement f\u00fcr Microsoft 365 und Power Platform  (m/w/d)",
-    "company": "RSM Ebner Stolz",
-    "first_seen": "2026-11-09"
-  },
-  "a24893ed0ee485acaa183d9a5fe91d31": {
-    "title": "IT-Consultant (m/w/d)",
-    "company": "S-Management Services GmbH - Ein Unternehmen der DSV-Gruppe",
-    "first_seen": "2026-11-09"
-  },
-  "7e496d4f82bc1b2c0576f5ce35fdbbd9": {
-    "title": "IT-Consultant (m/w/d) Schwerpunkt SAP FI/CO",
-    "company": "WM SE",
-    "first_seen": "2026-11-09"
-  },
-  "4b045754873c98d5ebb2ac0be31b44b8": {
-    "title": "Transformation Manager PMO (m/w/d)",
-    "company": "MEWA Textil-Service SE & CO. Management OHG",
-    "first_seen": "2026-11-09"
-  },
-  "12135a8010278537b67d723dc595dec4": {
-    "title": "Senior Account Manager - IT-Vertrieb / Cloud / B2B (m/w/d)",
-    "company": "Advanced UniByte GmbH",
-    "first_seen": "2026-11-09"
-  },
-  "9550c6b49afed735bd7daa4405d36317": {
-    "title": "PMO Manager Digital & Technology (all genders)",
-    "company": "Inovisco Mobile Media GmbH",
-    "first_seen": "2026-11-09"
-  },
-  "5d23c7e4e8808aa7e82ce2f2cf978eaa": {
-    "title": "IT-Projektleiter*in Digitalisierung (m/w/d)",
-    "company": "S.I.S. S\u00fcd Industrie-Anlagen-Service GmbH",
-    "first_seen": "2026-11-09"
-  },
-  "d26d17e0b77a7ab905cf22b3f09ee3d2": {
-    "title": "IT Project Manager (w/m/d)",
-    "company": "IQ-optimize Software GmbH",
-    "first_seen": "2026-11-09"
-  },
-  "d082a73e6dbe71acf9f6c526a7aa4587": {
-    "title": "IT Projekt- und Prozessmanager (m/w/d)",
-    "company": "AXXUM GmbH",
-    "first_seen": "2026-11-09"
-  },
-  "74577681e02ed926149d6c34fb50e367": {
-    "title": "Technischer Projektleiter Software (m/w/d)",
-    "company": "KNDS Deutschland Mission Electronics",
-    "first_seen": "2026-11-09"
-  },
-  "3c561378933388b25daa4bdddb31a837": {
-    "title": "Rollout & Projektmanager (m/w/d) - Digital Health",
-    "company": "MEDIAN Unternehmensgruppe B.V. & Co. KG",
-    "first_seen": "2026-11-09"
-  },
-  "7f502569b15b041499816914fdc5b45c": {
-    "title": "Senior Consultant ITSM & Jira Service Management (w/m/d)",
-    "company": "Axians IT Business Solutions GmbH",
-    "first_seen": "2026-11-09"
-  },
-  "a281e4e9ea525f261b6050ab9cee0db4": {
-    "title": "Senior Channel Partner Acquisition Specialist (m/w/d) \u2013 DACH | SaaS & ITSM",
-    "company": "TOPdesk Deutschland GmbH",
-    "first_seen": "2026-11-09"
-  },
-  "75a8a9b93cd1d2ec20653107f24564c9": {
-    "title": "Service & Product Owner ITSM / Matrix42 (m/w/d)",
-    "company": "CompuGroup Medical SE & Co. KGaA",
-    "first_seen": "2026-11-09"
-  },
-  "7023dc84ac807a7799aa105a485903bd": {
-    "title": "Senior IT Architekt - PEGA (m/w/d)",
-    "company": "BWI GmbH",
-    "first_seen": "2026-11-10"
-  },
-  "bcfa8531bbb82e52f3a925f0bd0b8a80": {
-    "title": "IT Architect (E-Invoicing)",
-    "company": "SGI",
-    "first_seen": "2026-11-10"
-  },
-  "636ef0107eb14c31cae85a716d069e84": {
-    "title": "(IT-) Solution Architect (m/w/d) - Jobbird.com",
-    "company": "Jobster",
-    "first_seen": "2026-11-10"
-  },
-  "3e47c03229be3dd2189d50987114e3b6": {
-    "title": "Cloud Architect (all genders) in Berlin - Jobbird.com",
-    "company": "Jobster",
-    "first_seen": "2026-11-10"
-  },
-  "1e5d1c724f7a0048564db9defbb2c1d9": {
-    "title": "Senior IT Architect - LAN, WAN und/oder RAS (m/w/d)",
-    "company": "BWI GmbH",
-    "first_seen": "2026-11-10"
-  },
-  "cdb8fb1a5b0d07f6c941590b1e101e99": {
-    "title": "Azure Cloud Architect (Frankfurt, Kronberg, D\u00fcsseldorf,  Stuttgart, Berlin, Munich)",
-    "company": "Avanade",
-    "first_seen": "2026-11-10"
-  },
-  "b4cca0084da9a54054baacd3e3ff72fb": {
-    "title": "IT Support Specialist (all genders) f\u00fcr unseren Standort Berlin",
-    "company": "Vogel Communications Group GmbH & Co. KG",
-    "first_seen": "2026-11-10"
-  },
-  "7ef56bfca7fdc191ac0f366eef3b8eb2": {
-    "title": "Teamleiter*in Network Architecture & Infrastructure",
-    "company": "Deutsche Rentenversicherung",
-    "first_seen": "2026-11-10"
-  },
-  "b6866b70eaac2947bdeb12ceb3fd1e37": {
-    "title": "Manager:in (w/m/d) - Gesch\u00e4ftsentwicklung und IT-Beratung im Krankenhaus",
-    "company": "PD - Berater der \u00f6ffentlichen Hand GmbH",
-    "first_seen": "2026-11-10"
-  },
-  "046e7da404cb5e4fc1800d34dd1a4374": {
-    "title": "Senior Projektmanager (m/w/d)",
-    "company": "NEXNET GmbH",
-    "first_seen": "2026-11-10"
-  },
-  "cb089a7b5dd3b2f86d6a5094fb93bd90": {
-    "title": "Gesch\u00e4ftsbereichsleiter (m/w/d) Interne Services / IT",
-    "company": "AOK",
-    "first_seen": "2026-11-10"
-  },
-  "76611c7fd36cf6847adcd4cc9ddf636d": {
-    "title": "IT Support Specialist (all genders) f\u00fcr unseren Standort Berlin",
-    "company": "Vogel Communications Group",
-    "first_seen": "2026-11-10"
-  },
-  "8341beade21bd92d545acbe6984b494c": {
-    "title": "Technical Lead - IT & Operations (f/m/d)",
-    "company": "Trakken GmbH",
-    "first_seen": "2026-11-10"
-  },
-  "c207709a972b023238337c7b88bc053f": {
-    "title": "Operational IT Lead (m/w/d)",
-    "company": "iris-GmbH infrared & intelligent sensors",
-    "first_seen": "2026-11-10"
-  },
-  "d8c9b0b445873a644f76a9565b68c38a": {
-    "title": "IT-Consultant Handel & Digitalisierung - Point of Sale (all genders)",
-    "company": "adesso SE",
-    "first_seen": "2026-11-10"
-  },
-  "05896415bb8df2d2ea3310f15edadd09": {
-    "title": "Senior Project Manager - IT / Cloud / Agile (m/w/d)",
-    "company": "Workwise GmbH",
-    "first_seen": "2026-11-10"
-  },
-  "8727d4cde7f7603db5286fe0cecda615": {
-    "title": "IT-Projektleiter / IT Project Manager (m/w/d) \u2013 Infrastructure & Operations",
-    "company": "APRIORI \u2013 BUSINESS SOLUTIONS AG",
-    "first_seen": "2026-11-10"
-  },
-  "bdfcc6e961191224a10fb745d75f7de2": {
-    "title": "Leiter/in IT (m/w/d)",
-    "company": "Dold Holzwerke GmbH",
-    "first_seen": "2026-11-10"
-  },
-  "14d1e2e17b7f9f3589d258b06a5b563c": {
-    "title": "Teamleiter IT & Digitalisierung (m/w/d)",
-    "company": "B\u00c4KO HANSA eG",
-    "first_seen": "2026-11-10"
-  },
-  "5ae190c57f9d5ba646c5570ce0bcc59a": {
-    "title": "Teamleiter IT (m/w/d) - mit gruppenweiter IT-Verantwortung",
-    "company": "ExpertHeads Consulting",
-    "first_seen": "2026-11-10"
-  },
-  "2b3c4d3833b4c76401af9c49d46887d5": {
-    "title": "Gesch\u00e4ftsbereichsleiter/in IT - Digitale L\u00f6sungen & Services (w-m-d)",
-    "company": "Hamburger Energiewerke",
-    "first_seen": "2026-11-10"
-  },
-  "171959575d0fa1193453294f276f0f6f": {
-    "title": "Head of IT (all genders) at MPI\u2011IS Stuttgart",
-    "company": "Max-Planck-Institut f\u00fcr Intelligente Systeme",
-    "first_seen": "2026-11-10"
-  },
-  "06334bb8350ebdd71a80cd47704af793": {
-    "title": "Spezialist IT Governance & IKT-Asset-Management (m/w/d)",
-    "company": "Z\u00fcrich Beteiligungs-Aktiengesellschaft (Deutschland)",
-    "first_seen": "2026-11-10"
-  },
-  "e397a1ebec6fc2cee80636aafc75f9fb": {
-    "title": "Senior IT & Digital Solutions Manager (m/w/d)",
-    "company": "MR PLAN GmbH",
-    "first_seen": "2026-11-10"
-  },
-  "4df2ff175328ffad3e7948467d91e646": {
-    "title": "Teamlead IT-Service & Innovation (m/w/d)",
-    "company": "Hochschul-IT-Services.nrw K\u00f6R",
-    "first_seen": "2026-11-10"
-  },
-  "d996d166394f74153530de24f3cf7695": {
-    "title": "IT Consultant Software & Data Solutions (mwd)",
-    "company": "HMS Analytical Software GmbH",
-    "first_seen": "2026-11-10"
-  },
-  "6381a4d219aa8f23ae514990b7163225": {
-    "title": "IT-Projektmanagerin / IT-Projektmanager (w/m/d) Business Intelligence - SAP BI und Analytics",
-    "company": "Bau- und Liegenschaftsbetrieb NRW",
-    "first_seen": "2026-11-10"
-  },
-  "d7de0cdac9c0bbc5e95c333bd8887a95": {
-    "title": "IT-Projektleiter im IT Service Management (m/w/d)",
-    "company": "Infokom GmbH",
-    "first_seen": "2026-11-10"
-  },
-  "454c126cb58ae258cece1f267edce916": {
-    "title": "Projektleiter KI & Digital Operations (m/w/d)",
-    "company": "VB Select AG",
-    "first_seen": "2026-11-10"
-  },
-  "087823686460d2f164f5652aa37f9b75": {
-    "title": "Technische*r Projektleiter*in - Hardware & Sensorik",
-    "company": "TWK-ELEKTRONIK GmbH",
-    "first_seen": "2026-11-10"
-  },
-  "0e21d97f60122a6781cf900802e7c59a": {
-    "title": "Senior Service Owner / IT Service Manager \u2013 ITSM (w/m/d)",
-    "company": "TransnetBW GmbH",
-    "first_seen": "2026-11-10"
-  },
-  "aefd61fe8deaa47f5e91b5f4167d5725": {
-    "title": "Platform & Infrastructure Lead (m/w/d)",
-    "company": "Delphi HR-Consulting GmbH",
-    "first_seen": "2026-11-10"
-  },
   "7d3fbb464ea1d3c1fa1b6c1447054d66": {
     "title": "Teamleiter IT Infrastruktur & IT Security (m/w/d)",
     "company": "Contipark Parkgaragengesellschaft mbH",
@@ -3878,5 +3383,220 @@
     "title": "IT-Krisenmanager (all genders) gesucht: Bring Gro\u00dfprojekte zur\u00fcck auf Kurs!",
     "company": "mi.ro Personalvermittlung",
     "first_seen": "2026-12-09"
+  },
+  "fcada1afd62b24a337470b4e58b124da": {
+    "title": "Head of IT & Security (m/w/d)",
+    "company": "CountR GmbH",
+    "first_seen": "2026-12-12"
+  },
+  "43878df43eb735123204da5c70a36938": {
+    "title": "Head of Group IT Security (x/f/m) - DKB",
+    "company": "DKB Code Factory GmbH",
+    "first_seen": "2026-12-12"
+  },
+  "e76b2c7e02035a1ffd8d8411804730d4": {
+    "title": "Director IT-Consulting Public \u2013 mit Teamverantwortung (m/w/d)",
+    "company": "CGI",
+    "first_seen": "2026-12-12"
+  },
+  "8c1421edaaf32fb2585766e3d4b43c5e": {
+    "title": "Head of Technology (m/w/d)",
+    "company": "KU64 Dr. Ziegler & Partner Zahn\u00e4rzte",
+    "first_seen": "2026-12-12"
+  },
+  "5ca3cdc79e105429ef16a36c6d2b4e3f": {
+    "title": "IT-Manager / Servicemanager (m/w/d)",
+    "company": "Evang. Diakonissenhaus Berlin Teltow Lehnin Stiftung b\u00fcrgerlichen Rechts",
+    "first_seen": "2026-12-12"
+  },
+  "013db5e14b88dcb889d99dd661034c74": {
+    "title": "IT Organisation & CIO Advisory Senior / Principal Consultant (m/w/d)",
+    "company": "mgm technology partners Vietnam",
+    "first_seen": "2026-12-12"
+  },
+  "7463f3bc19b8561d712423a25fafc93b": {
+    "title": "IT Organisation & CIO Advisory Senior / Principal Consultant (m/w/d)",
+    "company": "mgm consulting partners",
+    "first_seen": "2026-12-12"
+  },
+  "40bde0ff25933d3d8095a30a3a3ffbfd": {
+    "title": "(Senior) Principal Enterprise Architect (f/m/d) - MU Germany",
+    "company": "SAP",
+    "first_seen": "2026-12-12"
+  },
+  "6db5ca2b28b3afac594ac8389419ea83": {
+    "title": "IT Service Delivery Manager Public Sector (m/w/d)",
+    "company": "conet",
+    "first_seen": "2026-12-12"
+  },
+  "9242ace2bd4615823edd2e2d7457c943": {
+    "title": "SAP Programm- und Projektleiter Business Transformation - Technology Consulting (w/m/d)",
+    "company": "EY",
+    "first_seen": "2026-12-12"
+  },
+  "98c0fc5d038ee3ce1cc3cbc78d4f05b5": {
+    "title": "(Senior) IT-Manager Digitale Transformation ServiceNow (m/w/d) in Berlin",
+    "company": "Deloitte",
+    "first_seen": "2026-12-12"
+  },
+  "f5f9723ca7889ac2a69f15ebf1cf7399": {
+    "title": "Lead SAP Enterprise Architect (m/w/d)",
+    "company": "conet",
+    "first_seen": "2026-12-12"
+  },
+  "b96b287848c7ecbb6c66eb36f83f0b5d": {
+    "title": "Senior IT-Projektleiter f\u00fcr Digitale Transformation im Public Sector (m/w/d)",
+    "company": "mgm consulting partners",
+    "first_seen": "2026-12-12"
+  },
+  "e0f89c0cee4ed3d774144ee36aa36624": {
+    "title": "SPD-Parteivorstand: Referent*in IT-Management",
+    "company": "Sozialdemokratische Partei Deutschlands (SPD)",
+    "first_seen": "2026-12-12"
+  },
+  "bc6cbdf651c5adb5a3e60ea5b1ee394d": {
+    "title": "Senior Procurement Specialist - IT & Professional Services",
+    "company": "Delivery Hero",
+    "first_seen": "2026-12-12"
+  },
+  "49383f394bb42bcba18df54f85d3a2d5": {
+    "title": "IT Organisation & CIO Advisory Senior / Principal Consultant (m/w/d)",
+    "company": "mgm technology partners GmbH",
+    "first_seen": "2026-12-12"
+  },
+  "e44c6ea3a02519550faef233eebe3108": {
+    "title": "Solution Architect SAP BRIM (w/m/d)",
+    "company": "Capgemini",
+    "first_seen": "2026-12-12"
+  },
+  "1466a462b907baec7b7c4c8c0b2afe23": {
+    "title": "Procurement Officer, IT Major Enterprise Renewals",
+    "company": "International Rescue Committee",
+    "first_seen": "2026-12-12"
+  },
+  "ab468c80079b5424e333fa29e928e19c": {
+    "title": "Manager GxP & Digital Transformation | Life Sciences (all genders)",
+    "company": "AdEx Beratungs GmbH",
+    "first_seen": "2026-12-12"
+  },
+  "5347d2c27878a84c9c188eee96aa71f4": {
+    "title": "IT Service Delivery Manager Public Sector (m/w/d)",
+    "company": "CONET Technologies Holding GmbH",
+    "first_seen": "2026-12-12"
+  },
+  "3935ae2781a42c7cd9f9848b95d5c0da": {
+    "title": "IT-Support (m/w/d) \u2013 First-Level-Support",
+    "company": "LUTHER Rechtsanwaltsgesellschaft mbH",
+    "first_seen": "2026-12-12"
+  },
+  "ccea869e0a5ff1620608208387d5b23c": {
+    "title": "Senior Consultant GxP & Digital Transformation | Life Sciences (all genders)",
+    "company": "AdEx Beratungs GmbH",
+    "first_seen": "2026-12-12"
+  },
+  "3e5e40ee187591918779b72a62a1b083": {
+    "title": "IT-Leiter (m/w/d)",
+    "company": "CG Group GmbH",
+    "first_seen": "2026-12-12"
+  },
+  "9f18d672f212fb1fa23fe064024d97a8": {
+    "title": "Head of IT/Teamlead Rechenzentrum (*)",
+    "company": "Stolzberger GmbH",
+    "first_seen": "2026-12-12"
+  },
+  "0c74f659c124036f708adae177dedfc2": {
+    "title": "Principal Consultant (m/w/d) Netzwerkarchitekturen & Strategische Beratung",
+    "company": "Ratiodata SE",
+    "first_seen": "2026-12-12"
+  },
+  "380981fafcfd4a5b95eb534da237b61e": {
+    "title": "Lead SAP Enterprise Architect (m/w/d)",
+    "company": "conet",
+    "first_seen": "2026-12-12"
+  },
+  "9efcdfc95415e565fdbfc3627988b2fa": {
+    "title": "IT-Architekt:in",
+    "company": "Kassen\u00e4rztliche Vereinigung Berlin",
+    "first_seen": "2026-12-12"
+  },
+  "69b51dbd008aa94dcd3fd72053bcb4d8": {
+    "title": "Solution Architect - Grid Construction (w/m/d)",
+    "company": "50Hertz Transmission GmbH",
+    "first_seen": "2026-12-12"
+  },
+  "9e725106413c7e57f083ae048f687eae": {
+    "title": "IT Enterprise Architect (m/w/d), Berlin - ID: 14621",
+    "company": "Dussmann Group",
+    "first_seen": "2026-12-12"
+  },
+  "876e251fc0bdd20b53b334f8dc6df432": {
+    "title": "Solution IT Architect (m/w/d) bei innovationsstarken, zukunftsstarken Konzern in Deutschland",
+    "company": "KA Resources Recruitment SLU",
+    "first_seen": "2026-12-12"
+  },
+  "419cf0a137785468e7dbf85dd8eedfde": {
+    "title": "(Senior) IT-Architect Insurance (m/w/d)",
+    "company": "AAA Auctor Actor Advisor GmbH",
+    "first_seen": "2026-12-12"
+  },
+  "f9e45410726417fb88864f1c0eb033d8": {
+    "title": "Lead IT Architect (m/w/d) bei innovationsstarken, zukunftsstarken Konzern in Deutschland",
+    "company": "KA Resources Recruitment SLU",
+    "first_seen": "2026-12-12"
+  },
+  "0ca5b553359ab86e7cfe1f1cf9084b30": {
+    "title": "IT-Architektin/IT-Architekt - Schwerpunkt Sicherheit (m/w/d)",
+    "company": "Polizei Berlin",
+    "first_seen": "2026-12-12"
+  },
+  "f7d00f6444839c9df979989b47cb3e2e": {
+    "title": "Lead IT Architect (m/w/d)",
+    "company": "KA Resources Recruitment SLU",
+    "first_seen": "2026-12-12"
+  },
+  "2054e36f2f774aa54675e433411e5138": {
+    "title": "IT-Architekt*in / Solution Architect (d/m/w) \u2013 Systemintegration & Schnittstellen",
+    "company": "Toll Collect GmbH",
+    "first_seen": "2026-12-12"
+  },
+  "460bc361813a41f8c01c746e8c02a56b": {
+    "title": "IT Security Architect:in Anwendungen (w/m/d)",
+    "company": "Berliner Wasserbetriebe",
+    "first_seen": "2026-12-12"
+  },
+  "9e9fe49298644320f81d34e34e7a23c9": {
+    "title": "IT Architekt und Consultant f\u00fcr Datenmanagement (w|m|d)",
+    "company": "zeb",
+    "first_seen": "2026-12-12"
+  },
+  "89fcb21e711bc3181cd7b6f1052d6771": {
+    "title": "Solution Architekt Data Center & IT Infrastruktur (m/w/d) (remote)",
+    "company": "DIGIT4U Business Solutions GmbH",
+    "first_seen": "2026-12-12"
+  },
+  "5c25799119150d0ec8ec83c11fc0c9bd": {
+    "title": "Inhouse Business Consultant \u2013 Enterprise Architect (Unternehmensarchitekt:in)",
+    "company": "IAV GmbH",
+    "first_seen": "2026-12-12"
+  },
+  "2a137e5550ead74d2b84a5ffdb1ab90c": {
+    "title": "IT-Projektmanager Infrastruktur und Systeme (m/w/d)",
+    "company": "BT Berlin Transport GmbH",
+    "first_seen": "2026-12-12"
+  },
+  "b6c4d1e79cac6850547b44df03270a8c": {
+    "title": "IT-Projektleiter/Teamleiter Infrastruktur (m/w/d)",
+    "company": "Amadeus Fire AG",
+    "first_seen": "2026-12-12"
+  },
+  "ee4c774e252ef0d1ed31ce2dfbcdb75a": {
+    "title": "IT-Projektmanager Infrastruktur und Systeme (m/w/d)",
+    "company": "berliner verkehrsbetriebe",
+    "first_seen": "2026-12-12"
+  },
+  "ad5bbd8d8dca18c74e446a9a302ef4cf": {
+    "title": "IT-Betriebs\u00adadministration \u2013 Schwerpunkt RISE with SAP, SAP Basis und Cloud-Architektur (w/m/d)",
+    "company": "Bundesanstalt f\u00fcr Immobilienaufgaben",
+    "first_seen": "2026-12-12"
   }
 }
